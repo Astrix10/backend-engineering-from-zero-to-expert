@@ -32,3 +32,7 @@ Test an order-pricing component with discounts, taxes, currency rules, and clock
 - Tests cover boundaries, failure paths, concurrency, and duplicate requests.
 - No sleeps or dependence on test execution order.
 - Test names describe business behavior.
+
+
+## Practical expansion
+- [Practical workbook](practical-workbook.md)
