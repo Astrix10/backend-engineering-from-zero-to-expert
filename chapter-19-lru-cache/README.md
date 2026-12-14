@@ -35,3 +35,7 @@ Implement Java 21+ LRU cache with generic key/value types, sentinels, unit tests
 
 ## Practical expansion
 - [Practical workbook](practical-workbook.md)
+
+
+## Runnable Java implementation
+- [lru-cache Maven project](labs/lru-cache/README.md) — Java 21+ source and JUnit 5 tests.
