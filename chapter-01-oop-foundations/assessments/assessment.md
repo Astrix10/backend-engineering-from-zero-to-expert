@@ -1,14 +1,53 @@
-# Chapter 01 Assessment
+# Chapter 01 — Assessment
 
-## Knowledge check
-1. Which concept ensures an object controls how internal state changes? A) Inheritance B) Encapsulation C) Overloading D) Serialization
-2. Which is usually best modeled with composition? A) A payment processor has a retry policy B) A square is a geometric shape C) A savings account is a bank account D) A dog is an animal
-3. Main risk of returning a mutable internal collection? A) Slower compilation B) External code can violate invariants C) More startup allocation D) Prevents polymorphism
-4. Explain identity versus equality in two or three sentences.
-5. Design a pluggable notification sender contract. What belongs in the contract and what remains implementation-specific?
+## Section A — Concepts
 
-## Practical assessment
-Implement a Reservation with ID, positive seat count, and states REQUESTED, CONFIRMED, CANCELLED. Only REQUESTED may transition to CONFIRMED or CANCELLED; terminal states cannot transition again. Test valid and invalid transitions.
+1. Explain encapsulation using an invariant, not merely private fields.
+2. Distinguish entity identity from value equality.
+3. Explain why final references do not guarantee deep immutability.
+4. Describe one valid use of inheritance and one case where composition is safer.
+5. Explain how cohesion and coupling affect change cost.
 
-## Answer key
-1. B. 2. A. 3. B. 4. Identity distinguishes a particular object; equality determines whether two objects represent equivalent values. 5. A contract could expose send(Notification) and a documented result/error model. Provider credentials, HTTP clients, retries, and provider payloads belong in implementations.
+## Section B — Code review
+
+Review this pseudocode:
+
+~~~java
+class Wallet {
+    public BigDecimal balance;
+}
+class Checkout {
+    void pay(Wallet wallet, BigDecimal amount) {
+        wallet.balance = wallet.balance.subtract(amount);
+    }
+}
+~~~
+
+Identify at least four design defects and propose a corrected API. Include null, sign, and insufficient-funds behavior.
+
+## Section C — Design scenario
+
+Design a promotion engine with fixed-amount and percentage promotions. Requirements:
+- promotions cannot produce a negative final price;
+- only one promotion may be applied in the first version;
+- new promotion types may be added;
+- invalid configurations are rejected;
+- calculations are deterministic and testable.
+
+Deliver a class diagram, public API, implementation, unit tests, and a note explaining whether Strategy is justified.
+
+## Section D — Expert discussion
+
+A legacy backend has 40 services depending on a mutable Customer object. A proposed change makes it immutable and replaces setters with constructors. Describe a safe migration plan, compatibility strategy, testing approach, and rollout risks.
+
+## Scoring rubric (100 points)
+
+- Correct concepts and vocabulary: 15
+- Invariant and lifecycle modeling: 20
+- Responsibility assignment and cohesion: 20
+- Appropriate abstraction and trade-offs: 15
+- Code correctness and edge cases: 15
+- Test quality: 10
+- Clarity of explanation: 5
+
+A high score requires explaining why the design is appropriate, not just naming patterns.
