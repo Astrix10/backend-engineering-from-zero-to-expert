@@ -43,3 +43,7 @@ Benchmark two implementations of a product lookup and price calculation. Measure
 
 ## Practical expansion
 - [Practical workbook](practical-workbook.md)
+
+
+## Runnable Java implementation
+- [bounded-cache Maven project](labs/bounded-cache/README.md) — Java 21+ source and JUnit 5 tests.
