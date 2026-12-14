@@ -36,3 +36,7 @@ Implement reserve, confirm, cancel, check-in, and checkout. Add concurrent tests
 
 ## Practical expansion
 - [Practical workbook](practical-workbook.md)
+
+
+## Runnable Java implementation
+- [parking-allocation Maven project](labs/parking-allocation/README.md) — Java 21+ source and JUnit 5 tests.
