@@ -34,3 +34,7 @@ Implement token bucket with injected time source, deterministic unit tests, conc
 
 ## Practical expansion
 - [Practical workbook](practical-workbook.md)
+
+
+## Runnable Java implementation
+- [token-bucket-limiter Maven project](labs/token-bucket-limiter/README.md) — Java 21+ source and JUnit 5 tests.
