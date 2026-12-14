@@ -34,3 +34,7 @@ Implement an order-confirmation notification flow with email and SMS adapters, p
 
 ## Practical expansion
 - [Practical workbook](practical-workbook.md)
+
+
+## Runnable Java implementation
+- [notification-dispatcher Maven project](labs/notification-dispatcher/README.md) — Java 21+ source and JUnit 5 tests.
