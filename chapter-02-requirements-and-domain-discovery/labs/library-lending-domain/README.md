@@ -43,3 +43,7 @@ The in-memory adapters live inside the test class to keep infrastructure out of 
 - Add loan renewal policy and renewal limits.
 - Add persistence integration tests that race two borrowers for one copy.
 - Add an idempotency key for retried borrow commands.
+
+## Senior engineering review
+
+See [ENGINEERING-REVIEW.md](ENGINEERING-REVIEW.md) for design invariants, interaction diagrams, test matrix, production trade-offs, and SDE-2/SDE-3 interview extensions.
