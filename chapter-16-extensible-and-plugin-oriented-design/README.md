@@ -32,3 +32,7 @@ Build a notification provider SPI with Email and SMS adapters. Add provider capa
 - Selection is deterministic and observable.
 - Configuration errors fail fast.
 - Extension lifecycle and compatibility are documented.
+
+
+## Practical expansion
+- [Practical workbook](practical-workbook.md)
