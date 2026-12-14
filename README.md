@@ -51,6 +51,22 @@ See [ROADMAP.md](ROADMAP.md) and [docs/learning-method.md](docs/learning-method.
 ## Chapter format
 Each complete chapter includes theory, diagrams, runnable examples, labs, exercises, solutions, interview questions, and assessments where relevant. Content is added as substantive learning units rather than empty placeholder folders.
 
+## Run all practical projects
+
+Every chapter lab is an independent Maven project. From the repository root, run all project test suites with:
+
+```bash
+bash scripts/verify-labs.sh
+```
+
+On Windows PowerShell:
+
+```powershell
+.\\scripts\\verify-labs.ps1
+```
+
+The scripts continue after an individual project fails and print a final pass/fail summary. GitHub Actions runs the same verification on pushes to `main`, pull requests targeting `main`, and manual dispatches. Each project currently targets Java 21.
+
 ## Study workflow
 1. Clarify requirements and assumptions.
 2. Model domain concepts and invariants.
