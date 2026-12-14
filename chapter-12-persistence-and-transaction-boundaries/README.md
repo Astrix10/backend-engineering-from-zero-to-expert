@@ -38,3 +38,7 @@ Implement a transfer between two accounts. Enforce positive amount, same-currenc
 - External calls occur outside long-running DB transactions.
 - Locking and retry policy are documented.
 - Tests exercise actual database semantics using integration infrastructure.
+
+
+## Practical expansion
+- [Practical workbook](practical-workbook.md)
