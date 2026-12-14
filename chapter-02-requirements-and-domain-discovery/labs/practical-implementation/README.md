@@ -25,3 +25,6 @@ Requirements have stable IDs and observable acceptance criteria; assumptions and
 
 ## Interview walkthrough
 Explain the problem, clarify requirements, state invariants, draw the model, walk through one success and one failure path, discuss concurrency/persistence implications, and justify trade-offs.
+
+## Runnable Java implementation
+See the [Java 21+ Maven library lending project](../library-lending-domain/README.md) for domain code, application orchestration, JUnit 5 tests and implementation diagrams.
