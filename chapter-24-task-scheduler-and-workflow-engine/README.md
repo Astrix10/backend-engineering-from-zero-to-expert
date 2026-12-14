@@ -35,3 +35,7 @@ Build a durable task runner with scheduled tasks, worker claims, lease renewal, 
 
 ## Practical expansion
 - [Practical workbook](practical-workbook.md)
+
+
+## Runnable Java implementation
+- [task-lease-scheduler Maven project](labs/task-lease-scheduler/README.md) — Java 21+ source and JUnit 5 tests.
