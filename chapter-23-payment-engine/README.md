@@ -31,3 +31,7 @@ Do not hold a DB transaction open during provider network calls. Persist attempt
 
 ## Lab / acceptance criteria
 Implement authorize, capture, void, partial refund, webhook processing, and reconciliation with a fake provider. Tests cover duplicate requests, timeout after provider success, duplicate/out-of-order webhooks, partial refunds, and concurrent capture/refund attempts. Use BigDecimal or integer minor units with explicit currency scale/rounding policy.
+
+
+## Practical expansion
+- [Practical workbook](practical-workbook.md)
