@@ -40,3 +40,7 @@ Design an API for creating and cancelling a reservation. Include OpenAPI-style r
 ## Practical expansion
 - [Practical implementation lab](labs/practical-implementation/README.md)
 - [Practical design models](diagrams/practical-models.md)
+
+
+## Runnable Java implementation
+- [customer-order-api-contract Maven project](labs/customer-order-api-contract/README.md) — Java 21+ source and JUnit 5 tests.
