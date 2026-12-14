@@ -32,3 +32,7 @@ HELD → CONFIRMED → CHECKED_IN → COMPLETED; alternate transitions include E
 
 ## Lab / acceptance criteria
 Implement reserve, confirm, cancel, check-in, and checkout. Add concurrent tests proving no double booking, expiry tests with injected Clock, pricing policy tests, and persistence integration tests. Explain why checking availability before insert is insufficient.
+
+
+## Practical expansion
+- [Practical workbook](practical-workbook.md)
