@@ -35,3 +35,7 @@ Implement authorize, capture, void, partial refund, webhook processing, and reco
 
 ## Practical expansion
 - [Practical workbook](practical-workbook.md)
+
+
+## Runnable Java implementation
+- [payment-lifecycle Maven project](labs/payment-lifecycle/README.md) — Java 21+ source and JUnit 5 tests.
