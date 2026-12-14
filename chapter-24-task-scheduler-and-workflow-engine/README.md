@@ -31,3 +31,7 @@ Multiple workers can compete for due tasks. Claim with database atomic update/lo
 
 ## Lab / acceptance criteria
 Build a durable task runner with scheduled tasks, worker claims, lease renewal, retry policy, cancellation, and a two-step workflow with compensation. Test worker crash, duplicate delivery, lease expiry, stale worker, DST boundary, and poison task.
+
+
+## Practical expansion
+- [Practical workbook](practical-workbook.md)
