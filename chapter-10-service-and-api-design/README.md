@@ -35,3 +35,8 @@ Design an API for creating and cancelling a reservation. Include OpenAPI-style r
 - Retry semantics are explicit for mutations.
 - Application orchestration and domain invariants are separated.
 - API changes have compatibility and deprecation plans.
+
+
+## Practical expansion
+- [Practical implementation lab](labs/practical-implementation/README.md)
+- [Practical design models](diagrams/practical-models.md)
