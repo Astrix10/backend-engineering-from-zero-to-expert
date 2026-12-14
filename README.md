@@ -24,11 +24,11 @@ A practical curriculum for mastering **Backend Low-Level Design (LLD)** with Jav
 1. [OOP Foundations](chapter-01-oop-foundations/README.md)
 2. [Requirements and Domain Discovery](chapter-02-requirements-and-domain-discovery/README.md)
 3. [UML and Behavioral Modeling](chapter-03-uml-and-behavioral-modeling/README.md)
-4. Clean Code and Object Collaboration
-5. SOLID Principles
-6. Creational Design Patterns
-7. Structural Design Patterns
-8. Behavioral Design Patterns
+4. [Clean Code and Object Collaboration](chapter-04-clean-code-and-object-collaboration/README.md)
+5. [SOLID Principles](chapter-05-solid-principles/README.md)
+6. [Creational Design Patterns](chapter-06-creational-design-patterns/README.md)
+7. [Structural Design Patterns](chapter-07-structural-design-patterns/README.md)
+8. [Behavioral Design Patterns](chapter-08-behavioral-design-patterns/README.md)
 9. Domain Modeling and DDD Building Blocks
 10. Service and API Design
 11. Concurrency and Thread Safety
