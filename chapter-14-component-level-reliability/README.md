@@ -34,3 +34,7 @@ Build a shipping-quote adapter with timeout, bounded retry for transient failure
 - Unknown outcomes are reconciled rather than blindly repeated.
 - Fallbacks do not violate domain invariants.
 - Reliability mechanisms have metrics and tests.
+
+
+## Practical expansion
+- [Practical workbook](practical-workbook.md)
