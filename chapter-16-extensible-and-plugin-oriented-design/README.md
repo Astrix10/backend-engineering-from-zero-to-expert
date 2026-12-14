@@ -36,3 +36,7 @@ Build a notification provider SPI with Email and SMS adapters. Add provider capa
 
 ## Practical expansion
 - [Practical workbook](practical-workbook.md)
+
+
+## Runnable Java implementation
+- [plugin-registry Maven project](labs/plugin-registry/README.md) — Java 21+ source and JUnit 5 tests.
