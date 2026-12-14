@@ -51,3 +51,7 @@ Be ready to justify aggregate boundaries, entity/value-object equality, domain-e
 ## Practical expansion
 - [Practical implementation lab](labs/practical-implementation/README.md)
 - [Practical design models](diagrams/practical-models.md)
+
+
+## Runnable Java implementation
+- [subscription-aggregate Maven project](labs/subscription-aggregate/README.md) — Java 21+ source and JUnit 5 tests.
