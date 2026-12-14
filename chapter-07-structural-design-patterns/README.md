@@ -9,3 +9,7 @@ This chapter's interview preparation includes a curated question bank and detail
 ## Practical expansion
 - [Practical implementation lab](labs/practical-implementation/README.md)
 - [Practical design models](diagrams/practical-models.md)
+
+
+## Runnable Java implementation
+- [legacy-shipping-adapter Maven project](labs/legacy-shipping-adapter/README.md) — Java 21+ source and JUnit 5 tests.
