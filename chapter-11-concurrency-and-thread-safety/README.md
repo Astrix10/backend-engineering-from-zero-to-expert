@@ -51,3 +51,7 @@ Implement a thread-safe inventory reservation component. Define stock invariants
 ## Practical expansion
 - [Practical implementation lab](labs/practical-implementation/README.md)
 - [Practical design models](diagrams/practical-models.md)
+
+
+## Runnable Java implementation
+- [inventory-reservation Maven project](labs/inventory-reservation/README.md) — Java 21+ source and JUnit 5 tests.
