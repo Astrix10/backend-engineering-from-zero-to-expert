@@ -30,3 +30,7 @@ Return 429 with stable error code and optionally Retry-After. Distinguish user q
 
 ## Lab / acceptance criteria
 Implement token bucket with injected time source, deterministic unit tests, concurrent tests, and Redis-backed atomic implementation. Test burst, refill, clock behavior, multi-instance consistency, key expiry, and Redis outage policy. Explain fail-open versus fail-closed trade-offs.
+
+
+## Practical expansion
+- [Practical workbook](practical-workbook.md)
