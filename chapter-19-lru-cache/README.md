@@ -31,3 +31,7 @@ TTL needs expiration semantics and a time source; weighted capacity needs accoun
 
 ## Lab / acceptance criteria
 Implement Java 21+ LRU cache with generic key/value types, sentinels, unit tests for recency and eviction, capacity edge cases, randomized reference-model tests, and a concurrent version. Benchmark against a simple synchronized LinkedHashMap baseline using JMH. Explain why average O(1) does not guarantee low tail latency.
+
+
+## Practical expansion
+- [Practical workbook](practical-workbook.md)
