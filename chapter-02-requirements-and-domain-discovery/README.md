@@ -10,3 +10,8 @@ A design built on misunderstood requirements is still a bad design, even when it
 - Turn scenarios into acceptance criteria.
 
 Contents: [Theory](theory/theory.md), [Library discovery lab](labs/lab-01-library-discovery/README.md), [Exercises](exercises/README.md), [Interview questions](interview-questions/questions.md).
+
+
+## Practical expansion
+- [Practical implementation lab](labs/practical-implementation/README.md)
+- [Practical design models](diagrams/practical-models.md)
