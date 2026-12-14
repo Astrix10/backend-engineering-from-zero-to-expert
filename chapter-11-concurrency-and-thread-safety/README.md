@@ -46,3 +46,8 @@ Implement a thread-safe inventory reservation component. Define stock invariants
 - No unbounded task submission.
 - Interruption and shutdown are handled.
 - Tests force concurrency rather than relying on sleeps.
+
+
+## Practical expansion
+- [Practical implementation lab](labs/practical-implementation/README.md)
+- [Practical design models](diagrams/practical-models.md)
