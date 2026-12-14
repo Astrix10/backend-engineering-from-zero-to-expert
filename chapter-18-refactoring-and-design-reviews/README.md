@@ -40,3 +40,7 @@ Take a deliberately tangled order service. Add characterization tests, identify 
 - Tests fail before the fix when appropriate.
 - Review feedback is actionable and respectful.
 - Design decisions include alternatives and consequences.
+
+
+## Practical expansion
+- [Practical workbook](practical-workbook.md)
