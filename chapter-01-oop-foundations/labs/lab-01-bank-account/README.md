@@ -60,3 +60,7 @@ The project is intentionally framework-free. The production code is under `src/m
 
 ## Interview discussion
 Be prepared to explain why `BigDecimal` is used instead of `double`, why currency belongs in the value object, why a getter is acceptable while a setter is not, why this class is not thread-safe, and why an in-memory invariant does not establish a database-level concurrency guarantee.
+
+## Senior engineering review
+
+See [ENGINEERING-REVIEW.md](ENGINEERING-REVIEW.md) for design invariants, interaction diagrams, test matrix, production trade-offs, and SDE-2/SDE-3 interview extensions.
