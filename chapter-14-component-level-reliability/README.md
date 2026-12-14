@@ -38,3 +38,7 @@ Build a shipping-quote adapter with timeout, bounded retry for transient failure
 
 ## Practical expansion
 - [Practical workbook](practical-workbook.md)
+
+
+## Runnable Java implementation
+- [retry-policy Maven project](labs/retry-policy/README.md) — Java 21+ source and JUnit 5 tests.
