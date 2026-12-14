@@ -26,3 +26,7 @@ Refactor a procedural invoice workflow into a service layer plus domain model. A
 - Domain logic does not leak into persistence or transport adapters.
 - Transaction coordination has one clear owner.
 - No duplicate abstraction over the same responsibility.
+
+
+## Practical expansion
+- [Practical workbook](practical-workbook.md)
