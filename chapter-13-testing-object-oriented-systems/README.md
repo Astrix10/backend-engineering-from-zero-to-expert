@@ -36,3 +36,7 @@ Test an order-pricing component with discounts, taxes, currency rules, and clock
 
 ## Practical expansion
 - [Practical workbook](practical-workbook.md)
+
+
+## Runnable Java implementation
+- [discount-engine Maven project](labs/discount-engine/README.md) — Java 21+ source and JUnit 5 tests.
