@@ -4,3 +4,8 @@ This chapter's interview preparation includes a curated question bank and detail
 
 - [Interview questions](interview-questions/questions.md)
 - [Answers and explanations](interview-questions/answers-and-explanations.md)
+
+
+## Practical expansion
+- [Practical implementation lab](labs/practical-implementation/README.md)
+- [Practical design models](diagrams/practical-models.md)
