@@ -16,6 +16,7 @@ LLD is about assigning state and behavior to collaborating objects. Pattern name
 - [Core theory](theory/theory.md)
 - [Object lifecycle](theory/object-lifecycle.md)
 - [Class model](diagrams/class-model.md)
+- [Bank account UML class diagram](diagrams/bank-account-class-model.md)
 - [Sequence diagrams](diagrams/sequence-diagrams.md)
 - [Worked Java examples](examples/README.md)
 - [Runnable bank account lab](labs/lab-01-bank-account/README.md)
