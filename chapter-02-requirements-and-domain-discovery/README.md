@@ -12,6 +12,10 @@ A design built on misunderstood requirements is still a bad design, even when it
 Contents: [Theory](theory/theory.md), [Library discovery lab](labs/lab-01-library-discovery/README.md), [Exercises](exercises/README.md), [Interview questions](interview-questions/questions.md).
 
 
+## Runnable implementation
+- [Java 21+ Maven library lending project](labs/library-lending-domain/README.md) — domain model, borrowing policy, application service and JUnit 5 tests.
+- [Implementation diagrams](diagrams/implementation-models.md)
+
 ## Practical expansion
 - [Practical implementation lab](labs/practical-implementation/README.md)
 - [Practical design models](diagrams/practical-models.md)
