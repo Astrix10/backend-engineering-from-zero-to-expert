@@ -44,3 +44,7 @@ Take a deliberately tangled order service. Add characterization tests, identify 
 
 ## Practical expansion
 - [Practical workbook](practical-workbook.md)
+
+
+## Runnable Java implementation
+- [safe-refactoring-example Maven project](labs/safe-refactoring-example/README.md) — Java 21+ source and JUnit 5 tests.
