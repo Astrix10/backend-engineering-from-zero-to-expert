@@ -30,3 +30,7 @@ Refactor a procedural invoice workflow into a service layer plus domain model. A
 
 ## Practical expansion
 - [Practical workbook](practical-workbook.md)
+
+
+## Runnable Java implementation
+- [unit-of-work Maven project](labs/unit-of-work/README.md) — Java 21+ source and JUnit 5 tests.
