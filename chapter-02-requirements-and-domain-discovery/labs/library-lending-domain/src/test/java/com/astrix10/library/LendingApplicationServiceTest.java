@@ -88,6 +88,15 @@ class LendingApplicationServiceTest {
     }
 
     @Test
+    void rejectsMemberWithOverdueActiveLoan() {
+        UUID previousCopyId = UUID.randomUUID();
+        Loan overdue = new Loan(UUID.randomUUID(), memberId, previousCopyId,
+                now.minus(Duration.ofDays(20)), now.minus(Duration.ofDays(1)));
+        loans.data.put(overdue.id(), overdue);
+        assertThrows(DomainException.class, () -> service.borrow(memberId, copyId));
+    }
+
+    @Test
     void rejectsUnknownMember() {
         assertThrows(DomainException.class, () -> service.borrow(UUID.randomUUID(), copyId));
     }
