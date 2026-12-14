@@ -18,11 +18,12 @@ public final class BorrowingPolicy {
     }
 
     /** Rejects inactive members, overdue accounts and members at their loan limit. */
-    public void assertEligible(Member member, List<Loan> activeLoans) {
+    public void assertEligible(Member member, List<Loan> activeLoans, java.time.Instant now) {
         Objects.requireNonNull(member, "member");
         Objects.requireNonNull(activeLoans, "activeLoans");
+        Objects.requireNonNull(now, "now");
         if (!member.isActive()) throw new DomainException("Member account is inactive");
-        if (activeLoans.stream().anyMatch(Loan::isOverdueMarker)) {
+        if (activeLoans.stream().anyMatch(loan -> loan.isOverdueAt(now))) {
             throw new DomainException("Member has an overdue loan");
         }
         if (activeLoans.size() >= maximumActiveLoans) throw new DomainException("Member has reached the active-loan limit");
