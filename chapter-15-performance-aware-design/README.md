@@ -39,3 +39,7 @@ Benchmark two implementations of a product lookup and price calculation. Measure
 - Correctness and concurrency tests remain green.
 - p95/p99 and resource costs are measured.
 - No benchmark result is presented without environment details.
+
+
+## Practical expansion
+- [Practical workbook](practical-workbook.md)
