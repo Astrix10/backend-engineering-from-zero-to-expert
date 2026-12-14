@@ -29,17 +29,22 @@ A practical curriculum for mastering **Backend Low-Level Design (LLD)** with Jav
 6. [Creational Design Patterns](chapter-06-creational-design-patterns/README.md)
 7. [Structural Design Patterns](chapter-07-structural-design-patterns/README.md)
 8. [Behavioral Design Patterns](chapter-08-behavioral-design-patterns/README.md)
-9. Domain Modeling and DDD Building Blocks
-10. Service and API Design
-11. Concurrency and Thread Safety
-12. Persistence and Transaction Boundaries
-13. Testing Object-Oriented Systems
-14. Component-Level Reliability
-15. Performance-Aware Design
-16. Extensible and Plugin-Oriented Design
-17. Enterprise Design Patterns
-18. Refactoring and Design Reviews
-19–24. LRU Cache, Rate Limiter, Notification Engine, Parking/Reservation, Payment Engine, Task Scheduler/Workflow Engine.
+9. [Domain Modeling and DDD Building Blocks](chapter-09-domain-modeling-and-ddd-building-blocks/README.md)
+10. [Service and API Design](chapter-10-service-and-api-design/README.md)
+11. [Concurrency and Thread Safety](chapter-11-concurrency-and-thread-safety/README.md)
+12. [Persistence and Transaction Boundaries](chapter-12-persistence-and-transaction-boundaries/README.md)
+13. [Testing Object-Oriented Systems](chapter-13-testing-object-oriented-systems/README.md)
+14. [Component-Level Reliability](chapter-14-component-level-reliability/README.md)
+15. [Performance-Aware Design](chapter-15-performance-aware-design/README.md)
+16. [Extensible and Plugin-Oriented Design](chapter-16-extensible-and-plugin-oriented-design/README.md)
+17. [Enterprise Design Patterns](chapter-17-enterprise-design-patterns/README.md)
+18. [Refactoring and Design Reviews](chapter-18-refactoring-and-design-reviews/README.md)
+19. [LRU Cache](chapter-19-lru-cache/README.md)
+20. [Rate Limiter](chapter-20-rate-limiter/README.md)
+21. [Notification Engine](chapter-21-notification-engine/README.md)
+22. [Parking and Reservation System](chapter-22-parking-and-reservation-system/README.md)
+23. [Payment Engine](chapter-23-payment-engine/README.md)
+24. [Task Scheduler and Workflow Engine](chapter-24-task-scheduler-and-workflow-engine/README.md)
 
 See [ROADMAP.md](ROADMAP.md) and [docs/learning-method.md](docs/learning-method.md).
 
