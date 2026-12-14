@@ -5,3 +5,8 @@ Diagrams are communication tools. Use the smallest diagram that makes structure,
 Objectives: draw class diagrams; model runtime interactions with sequence diagrams; model lifecycle rules with state diagrams; distinguish association, aggregation, composition, and dependency; keep diagrams aligned with implementation.
 
 Contents: [Theory](theory/theory.md), [Class diagram](diagrams/class-diagram.md), [Sequence diagram](diagrams/sequence-diagram.md), [State diagram](diagrams/state-diagram.md), [Exercises](exercises/README.md).
+
+
+## Practical expansion
+- [Practical implementation lab](labs/practical-implementation/README.md)
+- [Practical design models](diagrams/practical-models.md)
