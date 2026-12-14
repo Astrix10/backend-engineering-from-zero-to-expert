@@ -42,3 +42,7 @@ Implement a transfer between two accounts. Enforce positive amount, same-currenc
 
 ## Practical expansion
 - [Practical workbook](practical-workbook.md)
+
+
+## Runnable Java implementation
+- [transactional-order-store Maven project](labs/transactional-order-store/README.md) — Java 21+ source and JUnit 5 tests.
