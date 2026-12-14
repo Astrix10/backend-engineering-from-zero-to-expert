@@ -30,3 +30,7 @@ Use an outbox for atomic business event creation, durable queueing, bounded retr
 
 ## Lab / acceptance criteria
 Implement an order-confirmation notification flow with email and SMS adapters, preference checks, template versions, outbox, retries, duplicate callback handling, and delivery audit. Tests cover opt-out, provider timeout, duplicate event, rate limit, and partial channel failure.
+
+
+## Practical expansion
+- [Practical workbook](practical-workbook.md)
