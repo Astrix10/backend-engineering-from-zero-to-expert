@@ -46,3 +46,8 @@ Model a subscription domain. Define Subscription, Plan, Money, BillingPeriod, an
 
 ## Interview focus
 Be ready to justify aggregate boundaries, entity/value-object equality, domain-event timing, and when DDD is unnecessary.
+
+
+## Practical expansion
+- [Practical implementation lab](labs/practical-implementation/README.md)
+- [Practical design models](diagrams/practical-models.md)
